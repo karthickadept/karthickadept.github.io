@@ -1,0 +1,415 @@
+﻿/* ==========================================================================
+   Theme Variables
+   ========================================================================== */
+:root {
+  --bg-body: #111514;
+  --bg-surface: #171c1b;
+  --bg-elevated: #1c2321;
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.16);
+
+  --text-primary: #f3efe6;
+  --text-secondary: #9fa8a4;
+  --text-muted: #707975;
+
+  --accent: #e5cfa3;
+  --accent-hover: #eedcb7;
+  --accent-text: #141716;
+
+  --font-serif: 'Fraunces', Georgia, serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+/* ==========================================================================
+   Base
+   ========================================================================== */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-body);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+/* ==========================================================================
+   Navbar
+   ========================================================================== */
+.site-navbar {
+  background-color: rgba(17, 21, 20, 0.92);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border-subtle);
+  padding: 0.9rem 0;
+}
+
+.brand-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  background-color: var(--accent);
+  color: var(--accent-text);
+  font-family: var(--font-mono);
+  font-weight: 600;
+  font-size: 0.72rem;
+  border-radius: 3px;
+}
+
+.brand-name {
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  color: var(--text-primary);
+}
+
+.site-navbar .nav-link {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  letter-spacing: 0.04em;
+  padding: 0.25rem 0;
+  transition: color 0.2s ease;
+}
+
+.site-navbar .nav-link:hover {
+  color: var(--text-primary);
+}
+
+.btn-nav-outline {
+  font-size: 0.75rem;
+  color: var(--text-primary);
+  border: 1px solid var(--border-strong);
+  border-radius: 3px;
+  padding: 0.4rem 0.9rem;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.btn-nav-outline:hover {
+  color: var(--text-primary);
+  border-color: var(--accent);
+  background-color: rgba(229, 207, 163, 0.08);
+}
+
+/* ==========================================================================
+   Timeline Axis & Section Layout
+   ========================================================================== */
+.timeline-wrapper {
+  position: relative;
+}
+
+.portfolio-section {
+  position: relative;
+  padding: 4.5rem 0 4.5rem 3.25rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+/* Vertical line running down the left side */
+.portfolio-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 15px;
+  width: 1px;
+  background-color: var(--border-subtle);
+}
+
+.hero-section {
+  padding-top: 4rem;
+}
+
+.hero-section::before {
+  top: 4.75rem;
+}
+
+/* Circular Element Icons */
+.timeline-node {
+  position: absolute;
+  left: 0;
+  top: 4.5rem;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-strong);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+
+.timeline-node svg {
+  width: 16px;
+  height: 16px;
+}
+
+.node-air {
+  color: #b7c2be;
+  border-color: rgba(183, 194, 190, 0.4);
+}
+
+.node-fire {
+  color: #d97757;
+  border-color: rgba(217, 119, 87, 0.45);
+}
+
+.node-earth {
+  color: #a6b89e;
+  border-color: rgba(166, 184, 158, 0.45);
+}
+
+.node-water {
+  color: #7ea8be;
+  border-color: rgba(126, 168, 190, 0.45);
+}
+
+.node-spirit {
+  color: #b497c9;
+  border-color: rgba(180, 151, 201, 0.45);
+}
+
+/* ==========================================================================
+   Typography & Buttons
+   ========================================================================== */
+.eyebrow {
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  color: var(--text-muted);
+  text-transform: uppercase;
+}
+
+.display-title {
+  font-family: var(--font-serif);
+  font-size: clamp(2.8rem, 5.5vw, 4.5rem);
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+}
+
+.section-title {
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 3.5vw, 2.75rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+}
+
+.lead-text {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  max-width: 46ch;
+}
+
+.about-text {
+  font-size: 1.05rem;
+  color: var(--text-secondary);
+  line-height: 1.7;
+  max-width: 54ch;
+}
+
+.btn-accent {
+  background-color: var(--accent);
+  color: var(--accent-text);
+  font-size: 0.75rem;
+  font-weight: 500;
+  padding: 0.7rem 1.3rem;
+  border-radius: 3px;
+  border: 1px solid var(--accent);
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.btn-accent:hover {
+  background-color: var(--accent-hover);
+  border-color: var(--accent-hover);
+  color: var(--accent-text);
+  transform: translateY(-1px);
+}
+
+.btn-dark-outline {
+  background-color: transparent;
+  color: var(--text-primary);
+  font-size: 0.75rem;
+  padding: 0.7rem 1.3rem;
+  border-radius: 3px;
+  border: 1px solid var(--border-strong);
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.btn-dark-outline:hover {
+  color: var(--text-primary);
+  border-color: var(--accent);
+  background-color: rgba(255, 255, 255, 0.04);
+}
+
+/* ==========================================================================
+   Hero Featured Frame & Index Strip
+   ========================================================================== */
+.featured-frame {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-strong);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.caption-bar {
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+  border-top: 1px solid var(--border-subtle);
+}
+
+.hero-index {
+  border-top: 1px solid var(--border-subtle);
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  color: var(--text-muted);
+}
+
+/* ==========================================================================
+   Project Cards
+   ========================================================================== */
+.project-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 4px;
+  overflow: hidden;
+  transition: border-color 0.25s ease, transform 0.25s ease;
+}
+
+.project-card:hover {
+  border-color: var(--border-strong);
+  transform: translateY(-2px);
+}
+
+.project-meta {
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  color: var(--accent);
+}
+
+.project-title {
+  font-family: var(--font-serif);
+  font-size: 1.55rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.project-desc {
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+}
+
+.project-link {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.project-link:hover {
+  color: var(--accent);
+}
+
+/* ==========================================================================
+   Skills Pills & Résumé Card
+   ========================================================================== */
+.skill-pill {
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  color: var(--text-secondary);
+  border: 1px solid var(--border-strong);
+  background-color: var(--bg-surface);
+  padding: 0.35rem 0.75rem;
+  border-radius: 3px;
+}
+
+.resume-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-strong);
+  border-radius: 4px;
+  padding: 0.9rem 1.2rem;
+  min-width: 240px;
+  transition: border-color 0.2s ease;
+}
+
+.resume-card:hover {
+  border-color: var(--accent);
+}
+
+.pdf-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.35rem 0.5rem;
+  font-size: 0.65rem;
+  font-weight: 600;
+  color: var(--accent);
+  background-color: rgba(229, 207, 163, 0.1);
+  border: 1px solid rgba(229, 207, 163, 0.3);
+  border-radius: 3px;
+}
+
+.resume-title {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.resume-sub {
+  font-size: 0.68rem;
+  color: var(--text-muted);
+}
+
+/* ==========================================================================
+   Footer
+   ========================================================================== */
+.site-footer {
+  border-top: 1px solid var(--border-subtle);
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  color: var(--text-muted);
+}
+
+.footer-link {
+  color: var(--text-muted);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer-link:hover {
+  color: var(--accent);
+}
+
+/* ==========================================================================
+   Responsive Adjustments
+   ========================================================================== */
+@media (max-width: 767.98px) {
+  .portfolio-section {
+    padding: 3rem 0 3rem 2.5rem;
+  }
+
+  .timeline-node {
+    top: 3rem;
+    width: 26px;
+    height: 26px;
+  }
+
+  .portfolio-section::before {
+    left: 12px;
+  }
+
+  .hero-section::before {
+    top: 3.5rem;
+  }
+}
+body
+{
+}

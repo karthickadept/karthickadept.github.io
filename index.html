@@ -1,60 +1,282 @@
-﻿<!doctype html>
+﻿<!DOCTYPE html>
 <html lang="en">
 	<head>
-		<!-- Required meta tags -->
-		<meta charset="utf-8">
-			<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Karthick Gunasekaran — Gameplay Programmer</title>
 
-				<!-- Bootstrap CSS -->
-				<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.1.3/dist/css/bootstrap.min.css" integrity="sha384-MCw98/SFnGE8fJT3GXwEOngsV7Zt27NXFoaoApmYm81iuXoPkFOJwJ8ERdknLPMO" crossorigin="anonymous">
+		<!-- Bootstrap 5.3 CSS -->
+		<link
+		  href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+		  rel="stylesheet"
+  />
 
-					<title>Hello, world!</title>
-				</head>
-	<!-- Optional JavaScript -->
-	<!-- jQuery first, then Popper.js, then Bootstrap JS -->
-	<script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
-	<script src="https://cdn.jsdelivr.net/npm/popper.js@1.14.3/dist/umd/popper.min.js" integrity="sha384-ZMP7rVo3mIykV+2+9J3UJ46jBk0WLaUAdn689aCwoqbBJiSnjAK/l8WvCWPIPm49" crossorigin="anonymous"></script>
-	<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.1.3/dist/js/bootstrap.min.js" integrity="sha384-ChfqqxuZUCnJSK3+MXmPNIyE6ZbWh2IMqE241rYiqJxyMiZ6OW/JmZQ5stwEULTy" crossorigin="anonymous"></script>
+		<!-- Google Fonts: Fraunces (Serif), Inter (Sans), JetBrains Mono (Mono) -->
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
+		<link
+		  href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+		  rel="stylesheet"
+  />
 
-	<body>
+		<!-- Custom Styles -->
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body id="top">
 
-		
-		<nav class="navbar navbar-expand-lg navbar-light bg-light">
-			<a class="navbar-brand" href="#">Navbar</a>
-			<button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-				<span class="navbar-toggler-icon"></span>
-			</button>
+		<!-- Navbar -->
+		<nav class="navbar navbar-expand-md navbar-dark site-navbar sticky-top">
+			<div class="container-xl px-4 px-lg-5">
+				<a class="navbar-brand d-flex align-items-center gap-2" href="#top">
+					<span class="brand-badge">KG</span>
+					<span class="brand-name font-mono">ALEX RIVERA</span>
+				</a>
 
-			<div class="collapse navbar-collapse" id="navbarSupportedContent">
-				<ul class="navbar-nav mr-auto">
-					<li class="nav-item active">
-						<a class="nav-link" href="#">
-							Home <span class="sr-only">(current)</span>
-						</a>
-					</li>
-					<li class="nav-item">
-						<a class="nav-link" href="#">Link</a>
-					</li>
-					<li class="nav-item dropdown">
-						<a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-							Dropdown
-						</a>
-						<div class="dropdown-menu" aria-labelledby="navbarDropdown">
-							<a class="dropdown-item" href="#">Action</a>
-							<a class="dropdown-item" href="#">Another action</a>
-							<div class="dropdown-divider"></div>
-							<a class="dropdown-item" href="#">Something else here</a>
-						</div>
-					</li>
-					<li class="nav-item">
-						<a class="nav-link disabled" href="#">Disabled</a>
-					</li>
-				</ul>
-				<form class="form-inline my-2 my-lg-0">
-					<input class="form-control mr-sm-2" type="search" placeholder="Search" aria-label="Search">
-						<button class="btn btn-outline-success my-2 my-sm-0" type="submit">Search</button>
-					</form>
+				<button
+				  class="navbar-toggler border-0"
+				  type="button"
+				  data-bs-toggle="collapse"
+				  data-bs-target="#mainNav"
+				  aria-controls="mainNav"
+				  aria-expanded="false"
+				  aria-label="Toggle navigation"
+      >
+					<span class="navbar-toggler-icon"></span>
+				</button>
+
+				<div class="collapse navbar-collapse justify-content-end" id="mainNav">
+					<ul class="navbar-nav align-items-md-center gap-md-4 mt-3 mt-md-0">
+						<li class="nav-item">
+							<a class="nav-link font-mono" href="#work">Work</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link font-mono" href="#about">About</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link font-mono" href="#resume">Résumé</a>
+						</li>
+						<li class="nav-item mt-2 mt-md-0">
+							<a class="btn btn-nav-outline font-mono" href="#contact">Contact ↗</a>
+						</li>
+					</ul>
+				</div>
 			</div>
 		</nav>
+
+		<!-- Main Content with Left Timeline Axis -->
+		<main class="container-xl px-4 px-lg-5 timeline-wrapper">
+
+			<!-- Section I: Hero / Air -->
+			<section class="portfolio-section hero-section" id="intro">
+				<div class="timeline-node node-air" aria-hidden="true">
+					<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+						<path d="M4 10h11a2.5 2.5 0 1 0-2.5-2.5M4 14h14a2.5 2.5 0 1 1-2.5 2.5M4 18h7" stroke-linecap="round"/>
+					</svg>
+				</div>
+
+				<div class="section-content">
+					<div class="row align-items-center g-5">
+						<div class="col-lg-6">
+							<p class="eyebrow font-mono mb-3">I / AIR · GAMEPLAY PROGRAMMER</p>
+							<h1 class="display-title mb-4">
+								Making games<br />feel good.
+							</h1>
+							<p class="lead-text mb-4">
+								I'm Alex, a gameplay programmer building responsive movement,
+								readable combat, and tools that make both easier to tune.
+							</p>
+							<div class="d-flex flex-wrap gap-3">
+								<a href="#work" class="btn btn-accent font-mono">Explore work ↓</a>
+								<a href="#contact" class="btn btn-dark-outline font-mono">Get in touch ↗</a>
+							</div>
+						</div>
+
+						<div class="col-lg-6">
+							<figure class="featured-frame m-0">
+								<div class="ratio ratio-16x9 featured-img-wrap">
+									<img
+									  src="rift-runner.jpg"
+									  alt="Rift Runner gameplay prototype"
+									  class="object-fit-cover"
+                />
+								</div>
+								<figcaption class="d-flex justify-content-between align-items-center px-3 py-2 font-mono caption-bar">
+									<span>FIG 01 / RIFT RUNNER</span>
+									<span>UE5 · C++</span>
+								</figcaption>
+							</figure>
+						</div>
+					</div>
+
+					<!-- Sub-index Strip -->
+					<div class="hero-index row g-3 mt-5 pt-4 font-mono">
+						<div class="col-md-4">01 / MOVEMENT SYSTEMS</div>
+						<div class="col-md-4 text-md-center">02 / COMBAT SYSTEMS</div>
+						<div class="col-md-4 text-md-end">03 / DESIGNER TOOLS</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- Section II: Selected Work / Fire -->
+			<section class="portfolio-section" id="work">
+				<div class="timeline-node node-fire" aria-hidden="true">
+					<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+						<path d="M12 3c2.5 3.5 5 6.2 5 10a5 5 0 1 1-10 0c0-2.5 1.2-4.6 2.5-6.2.3 1.4 1.2 2.2 1.2 2.2S11.2 6.2 12 3Z" stroke-linejoin="round"/>
+					</svg>
+				</div>
+
+				<div class="section-content">
+					<p class="eyebrow font-mono mb-2">II / FIRE · PROJECT INDEX</p>
+					<h2 class="section-title mb-4">Selected work</h2>
+
+					<div class="row g-4">
+						<!-- Card 1 -->
+						<div class="col-md-6">
+							<article class="project-card h-100 d-flex flex-column">
+								<div class="ratio ratio-16x9 project-img-wrap">
+									<img
+									  src="rift-runner.jpg"
+									  alt="Rift Runner"
+									  class="object-fit-cover"
+                />
+								</div>
+								<div class="project-body d-flex flex-column flex-grow-1 p-4">
+									<p class="project-meta font-mono mb-2">01 / UE5 / C++ / TRAVERSAL</p>
+									<h3 class="project-title mb-2">Rift Runner</h3>
+									<p class="project-desc mb-4 flex-grow-1">
+										A momentum-driven traversal prototype built around wall-runs,
+										air dashes, and clean transitions.
+									</p>
+									<a href="#" class="project-link font-mono">Read case study ↗</a>
+								</div>
+							</article>
+						</div>
+
+						<!-- Card 2 -->
+						<div class="col-md-6">
+							<article class="project-card h-100 d-flex flex-column">
+								<div class="ratio ratio-16x9 project-img-wrap">
+									<img
+									  src="signal-garden.jpg"
+									  alt="Signal Garden"
+									  class="object-fit-cover"
+                />
+								</div>
+								<div class="project-body d-flex flex-column flex-grow-1 p-4">
+									<p class="project-meta font-mono mb-2">02 / UNITY / C# / PUZZLE SYSTEMS</p>
+									<h3 class="project-title mb-2">Signal Garden</h3>
+									<p class="project-desc mb-4 flex-grow-1">
+										A grid puzzle prototype where routing light wakes dormant
+										machines and changes the board.
+									</p>
+									<a href="#" class="project-link font-mono">Prototype overview</a>
+								</div>
+							</article>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- Section III: About / Earth -->
+			<section class="portfolio-section" id="about">
+				<div class="timeline-node node-earth" aria-hidden="true">
+					<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+						<path d="M12 5 4 19h16L12 5Z" stroke-linejoin="round"/>
+						<path d="M8.5 13h7" stroke-linecap="round"/>
+					</svg>
+				</div>
+
+				<div class="section-content">
+					<div class="row align-items-start g-4">
+						<div class="col-lg-5">
+							<p class="eyebrow font-mono mb-2">III / EARTH · ABOUT</p>
+							<h2 class="section-title mb-0">How I work</h2>
+						</div>
+
+						<div class="col-lg-7">
+							<p class="about-text mb-4">
+								I like working between design and engineering. I build small test
+								levels, put mechanics in players' hands early, and give designers
+								the controls to keep tuning without a rebuild.
+							</p>
+							<div class="d-flex flex-wrap gap-2">
+								<span class="skill-pill font-mono">C++</span>
+								<span class="skill-pill font-mono">UNREAL 5</span>
+								<span class="skill-pill font-mono">C#</span>
+								<span class="skill-pill font-mono">UNITY</span>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- Section IV: Résumé / Water -->
+			<section class="portfolio-section" id="resume">
+				<div class="timeline-node node-water" aria-hidden="true">
+					<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+						<path d="M12 4s6 6.5 6 10.5a6 6 0 1 1-12 0C6 10.5 12 4 12 4Z" stroke-linejoin="round"/>
+					</svg>
+				</div>
+
+				<div class="section-content">
+					<div class="row align-items-center justify-content-between g-4">
+						<div class="col-lg-7">
+							<p class="eyebrow font-mono mb-2">IV / WATER · RÉSUMÉ</p>
+							<h2 class="section-title mb-2">Résumé</h2>
+							<p class="lead-text mb-0">
+								Gameplay programming, technical skills, and selected projects in
+								one printable document.
+							</p>
+						</div>
+
+						<div class="col-lg-4 d-flex justify-content-lg-end">
+							<a href="#" class="resume-card d-flex align-items-center gap-3 text-decoration-none">
+								<span class="pdf-badge font-mono">PDF</span>
+								<div>
+									<div class="resume-title">Alex Rivera · Résumé</div>
+									<div class="resume-sub font-mono">PDF not yet attached</div>
+								</div>
+							</a>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- Section V: Contact / Spirit -->
+			<section class="portfolio-section border-bottom-0" id="contact">
+				<div class="timeline-node node-spirit" aria-hidden="true">
+					<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+						<path d="M12 3 14.5 9.5 21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5L12 3Z" stroke-linejoin="round"/>
+					</svg>
+				</div>
+
+				<div class="section-content">
+					<div class="row align-items-center justify-content-between g-4">
+						<div class="col-lg-7">
+							<p class="eyebrow font-mono mb-2">V / SPIRIT · CONTACT</p>
+							<h2 class="section-title mb-0">Let's talk gameplay.</h2>
+						</div>
+
+						<div class="col-lg-5 d-flex justify-content-lg-end">
+							<a href="mailto:alex@alexrivera.dev" class="btn btn-accent font-mono px-4 py-3">
+								alex@alexrivera.dev ↗
+							</a>
+						</div>
+					</div>
+				</div>
+			</section>
+
+		</main>
+
+		<!-- Footer -->
+		<footer class="site-footer py-4">
+			<div class="container-xl px-4 px-lg-5 d-flex justify-content-between align-items-center font-mono">
+				<span>ALEX RIVERA / PORTFOLIO</span>
+				<a href="#top" class="footer-link">BACK TO TOP ↑</a>
+			</div>
+		</footer>
+
+		<!-- Bootstrap 5.3 JS -->
+		<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 	</body>
 </html>
