@@ -1,0 +1,150 @@
+## =====================================================================
+## Visual Studio & .NET / ASP.NET Core
+## =====================================================================
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# User-specific files (MonoDevelop/Xamarin Studio)
+*.userprefs
+
+# Mono auto generated files
+mono_crash.*
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio 2015/2017/2019/2022+ cache/options directory
+.vs/
+# Uncomment if you have tasks that create the project's static files in wwwroot
+#wwwroot/
+
+# Visual Studio Code (if used alongside Visual Studio)
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# MSTest / Visual Studio Test Results
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+*.trx
+*.coverage
+*.coveragexml
+
+# NuGet Packages
+*.nupkg
+*.snupkg
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+*.nuget.props
+*.nuget.targets
+
+# Microsoft Azure & Publish Profiles
+csx/
+*.build.csdef
+ecf/
+rcf/
+AppPackages/
+BundleArtifacts/
+Package.StoreAssociation.xml
+_pkginfo.txt
+*.appx
+*.appxbundle
+*.appxupload
+PublishProfiles/
+*.pubxml
+*.publishproj
+
+# SQL Server / LocalDB files
+*.mdf
+*.ldf
+*.ndf
+
+# Scaffolding & Temp files
+ScaffoldingReadMe.txt
+*.Cache
+ClientBin/
+~$*
+*~
+*.dbmdl
+*.dbproj.schemaview
+*.jfm
+*.pfx
+*.publishsettings
+
+## =====================================================================
+## Bootstrap, Front-End & Client-Side Dependencies
+## =====================================================================
+
+# Node.js / npm / Yarn (if compiling Bootstrap from Sass/SCSS)
+node_modules/
+.npm
+.yarn-integrity
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Compiled CSS / Sass Maps & Cache
+*.css.map
+*.js.map
+.sass-cache/
+
+# Uncomment these lines ONLY if your CI/CD pipeline compiles Sass/JS on deploy
+# dist/
+# wwwroot/lib/
+# wwwroot/css/*.min.css
+# wwwroot/js/*.min.js
+
+# Bower (legacy Bootstrap projects)
+bower_components/
+
+## =====================================================================
+## Secrets, Configuration & Environment Variables
+## =====================================================================
+
+.env
+.env.local
+.env.*.local
+appsettings.Development.json
+appsettings.*.local.json
+secrets.json
+
+## =====================================================================
+## Operating System Files
+## =====================================================================
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+
+# macOS (useful for cross-platform teams)
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
