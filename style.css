@@ -110,7 +110,6 @@ body {
   border-bottom: 1px solid var(--border-subtle);
 }
 
-/* Vertical line running down the left side */
 .portfolio-section::before {
   content: '';
   position: absolute;
@@ -129,7 +128,6 @@ body {
   top: 4.75rem;
 }
 
-/* Circular Element Icons */
 .timeline-node {
   position: absolute;
   left: 0;
@@ -187,7 +185,7 @@ body {
 
 .display-title {
   font-family: var(--font-serif);
-  font-size: clamp(2.8rem, 5.5vw, 4.5rem);
+  font-size: clamp(2.6rem, 5vw, 4.25rem);
   font-weight: 700;
   line-height: 1.05;
   letter-spacing: -0.02em;
@@ -205,7 +203,7 @@ body {
 .lead-text {
   font-size: 1rem;
   color: var(--text-secondary);
-  max-width: 46ch;
+  max-width: 48ch;
 }
 
 .about-text {
@@ -297,7 +295,7 @@ body {
 
 .project-title {
   font-family: var(--font-serif);
-  font-size: 1.55rem;
+  font-size: 1.5rem;
   font-weight: 600;
   color: var(--text-primary);
 }
@@ -319,7 +317,44 @@ body {
 }
 
 /* ==========================================================================
-   Skills Pills & Résumé Card
+   Industry Experience
+   ========================================================================== */
+.exp-list {
+  border-top: 1px solid var(--border-subtle);
+}
+
+.exp-item {
+  padding: 1.5rem 0;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.exp-date {
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  color: var(--accent);
+}
+
+.exp-company {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.exp-role {
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.exp-desc {
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+  max-width: 60ch;
+}
+
+/* ==========================================================================
+   Skills Pills, Résumé Card & Social Links
    ========================================================================== */
 .skill-pill {
   font-size: 0.68rem;
@@ -333,83 +368,4 @@ body {
 
 .resume-card {
   background-color: var(--bg-surface);
-  border: 1px solid var(--border-strong);
-  border-radius: 4px;
-  padding: 0.9rem 1.2rem;
-  min-width: 240px;
-  transition: border-color 0.2s ease;
-}
-
-.resume-card:hover {
-  border-color: var(--accent);
-}
-
-.pdf-badge {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  padding: 0.35rem 0.5rem;
-  font-size: 0.65rem;
-  font-weight: 600;
-  color: var(--accent);
-  background-color: rgba(229, 207, 163, 0.1);
-  border: 1px solid rgba(229, 207, 163, 0.3);
-  border-radius: 3px;
-}
-
-.resume-title {
-  font-size: 0.85rem;
-  font-weight: 600;
-  color: var(--text-primary);
-}
-
-.resume-sub {
-  font-size: 0.68rem;
-  color: var(--text-muted);
-}
-
-/* ==========================================================================
-   Footer
-   ========================================================================== */
-.site-footer {
-  border-top: 1px solid var(--border-subtle);
-  font-size: 0.68rem;
-  letter-spacing: 0.1em;
-  color: var(--text-muted);
-}
-
-.footer-link {
-  color: var(--text-muted);
-  text-decoration: none;
-  transition: color 0.2s ease;
-}
-
-.footer-link:hover {
-  color: var(--accent);
-}
-
-/* ==========================================================================
-   Responsive Adjustments
-   ========================================================================== */
-@media (max-width: 767.98px) {
-  .portfolio-section {
-    padding: 3rem 0 3rem 2.5rem;
-  }
-
-  .timeline-node {
-    top: 3rem;
-    width: 26px;
-    height: 26px;
-  }
-
-  .portfolio-section::before {
-    left: 12px;
-  }
-
-  .hero-section::before {
-    top: 3.5rem;
-  }
-}
-body
-{
-}
+  border
